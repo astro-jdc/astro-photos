@@ -20,13 +20,13 @@ classifiers = [
 
 # Base dependencies: everything Tier A needs. torch is deliberately NOT here.
 dependencies = [
-  "numpy>=2.0,<3",
-  "scipy>=1.13,<2",
-  "astropy>=6.1,<9",
-  "photutils>=2.0,<4",
-  "reproject>=0.13,<1",
-  "astroalign>=2.5,<3",
-  "sep>=1.4,<2",
+  "numpy>=2.5.5,<3",
+  "scipy>=1.18.1,<2",
+  "astropy>=8.0.3,<9",
+  "photutils>=3.1.1,<4",
+  "reproject>=0.21.0,<1",
+  "astroalign>=2.6.2,<3",
+  "sep>=1.4.1,<2",
   "rawpy>=0.22,<1",
   "pillow>=10.3,<14",
   "tifffile>=2024.5,<2027",
